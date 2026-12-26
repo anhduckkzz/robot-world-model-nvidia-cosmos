@@ -1,6 +1,6 @@
 """Resumable LoRA training loop.
 
-    python -m gr1_world_model.train --data data/gr1_dataset/train --output outputs/lora
+    python -m robot_world_model.train --data data/gr1_dataset/train --output outputs/lora
 """
 import argparse
 import csv

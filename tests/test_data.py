@@ -1,7 +1,7 @@
 import pytest
 
-from gr1_world_model.config import TrainConfig
-from gr1_world_model.data import pick_videos
+from robot_world_model.config import TrainConfig
+from robot_world_model.data import pick_videos
 
 
 def make_dataset(root, count):

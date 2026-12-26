@@ -1,4 +1,4 @@
-# GR1 World Model
+# Robot World Model on NVIDIA Cosmos
 
 LoRA fine-tuning of [NVIDIA Cosmos-Predict2.5-2B](https://huggingface.co/nvidia/Cosmos-Predict2.5-2B) so that,
 given one camera frame and an instruction, it imagines a **Fourier GR1 humanoid** carrying out the task
@@ -68,15 +68,15 @@ Requirements: Python 3.10+, a CUDA GPU (training used about 20 GiB), and access 
 on Hugging Face (`hf auth login`).
 
 ```bash
-git clone https://github.com/anhduckkzz/gr1-world-model.git
-cd gr1-world-model
+git clone https://github.com/anhduckkzz/robot-world-model-nvidia-cosmos.git
+cd robot-world-model-nvidia-cosmos
 pip install -e ".[inference]"
 ```
 
 Generate a video:
 
 ```bash
-python -m gr1_world_model.infer --image frame.png \
+python -m robot_world_model.infer --image frame.png \
   --prompt "Use the right hand to put the green pepper into the bag." --out out.mp4
 ```
 
@@ -84,9 +84,9 @@ python -m gr1_world_model.infer --image frame.png \
 
 ```bash
 bash scripts/prepare_data.sh                      # GR1-100 (train) and EVAL-175 (test)
-python -m gr1_world_model.train --data data/gr1_dataset/train --output outputs/lora \
+python -m robot_world_model.train --data data/gr1_dataset/train --output outputs/lora \
   --config configs/lora_rank32.json
-python -m gr1_world_model.compare --data data/gr1_dataset/test --output outputs/compare \
+python -m robot_world_model.compare --data data/gr1_dataset/test --output outputs/compare \
   --lora outputs/lora --limit 4
 ```
 
@@ -102,7 +102,7 @@ python scripts/plot_loss.py
 ```
 
 ```
-src/gr1_world_model/   config, data, flow-matching loss, training, inference, comparison
+src/robot_world_model/   config, data, flow-matching loss, training, inference, comparison
 configs/               training configuration
 scripts/               data preparation, loss plot
 tests/                 unit tests and a CPU end-to-end run

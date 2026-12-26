@@ -1,6 +1,6 @@
 """Generate a video from a first frame and an instruction.
 
-    python -m gr1_world_model.infer --image frame.png --prompt "Use the right hand to ..." --out out.mp4
+    python -m robot_world_model.infer --image frame.png --prompt "Use the right hand to ..." --out out.mp4
 
 The pipeline keeps the official Cosmos guardrail (pip install -e ".[inference]").
 """

@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "gr1-world-model"
+name = "robot-world-model-nvidia-cosmos"
 version = "0.1.0"
 description = "LoRA fine-tuning of Cosmos-Predict2.5-2B for Fourier GR1 humanoid manipulation videos"
 readme = "README.md"

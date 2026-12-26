@@ -9,8 +9,8 @@ from diffusers import (
     UniPCMultistepScheduler,
 )
 
-from gr1_world_model.config import TrainConfig
-from gr1_world_model.train import train
+from robot_world_model.config import TrainConfig
+from robot_world_model.train import train
 
 
 class TinyPipe:

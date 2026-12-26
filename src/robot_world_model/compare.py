@@ -1,6 +1,6 @@
 """Render base vs LoRA side by side for every `<name>.png` + `<name>.txt` pair in a folder.
 
-    python -m gr1_world_model.compare --data data/gr1_dataset/test --output outputs/compare
+    python -m robot_world_model.compare --data data/gr1_dataset/test --output outputs/compare
 """
 import argparse
 from pathlib import Path
