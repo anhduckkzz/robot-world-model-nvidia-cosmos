@@ -13,7 +13,7 @@ with its own arms.
 | Weights | [Hugging Face: anhduck/cosmos-predict2.5-2b-gr1-lora](https://huggingface.co/anhduck/cosmos-predict2.5-2b-gr1-lora) |
 | Weights and demo videos (mirror) | [Google Drive](https://drive.google.com/drive/folders/16TJL-Q60SvuW0nXSK7DWf66PXF4dOURn) |
 | Adapter | rank 32 LoRA, about 45.9M trainable parameters, 184 MB |
-| Training | 60 videos from GR1-100, 100 epochs (6,000 steps), one A100 40 GB, about 20 GiB peak VRAM |
+| Training | 60 videos from PhysicalAI-Robotics-GR00T-GR1, 100 epochs (6,000 steps), one A100 40 GB, about 20 GiB peak VRAM |
 
 ## Why
 
@@ -83,7 +83,7 @@ python -m robot_world_model.infer --image frame.png \
 ## Reproduce
 
 ```bash
-bash scripts/prepare_data.sh                      # GR1-100 (train) and EVAL-175 (test)
+bash scripts/prepare_data.sh                      # GR00T-GR1 (train) and EVAL-175 (test)
 python -m robot_world_model.train --data data/gr1_dataset/train --output outputs/lora \
   --config configs/lora_rank32.json
 python -m robot_world_model.compare --data data/gr1_dataset/test --output outputs/compare \
@@ -128,7 +128,7 @@ assets/                demo GIF, videos, loss curve
 - Base model: NVIDIA Cosmos-Predict2.5-2B, under the
   [NVIDIA Open Model License](https://developer.download.nvidia.com/licenses/nvidia-open-model-license-agreement-june-2024.pdf).
   **Built on NVIDIA Cosmos.** See [NOTICE](NOTICE).
-- Datasets: [GR1-100](https://huggingface.co/datasets/nvidia/GR1-100) and
+- Datasets: [PhysicalAI-Robotics-GR00T-GR1](https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-GR1) and
   [EVAL-175](https://huggingface.co/datasets/nvidia/EVAL-175), CC BY 4.0, NVIDIA. The demo media are generated
   from EVAL-175 first frames.
 - Training recipe follows the Cosmos LoRA example in this
