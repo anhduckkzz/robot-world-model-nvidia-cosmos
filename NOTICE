@@ -1,0 +1,4 @@
+Licensed by NVIDIA Corporation under the NVIDIA Open Model License.
+Built on NVIDIA Cosmos.
+
+Training code follows the Cosmos LoRA example of the diffusers project (Apache License 2.0).
